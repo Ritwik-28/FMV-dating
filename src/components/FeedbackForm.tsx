@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import { Send, Star, CheckCircle, AlertCircle } from 'lucide-react'
-import { trackFormSubmit, getUTMParams } from '@/utils/analytics'
+import { trackFormSubmit, getUTMParams } from '../utils/analytics'
 
 interface FormData {
   name: string

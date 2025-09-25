@@ -1,7 +1,7 @@
 'use client'
 import { useState, useRef } from 'react'
 import { Play, Volume2, VolumeX } from 'lucide-react'
-import { trackCTAClick, trackVideoPlay } from '@/utils/analytics'
+import { trackCTAClick, trackVideoPlay } from '../utils/analytics'
 
 export default function HeroSection() {
   const [isPlaying, setIsPlaying] = useState(false)
@@ -65,8 +65,7 @@ export default function HeroSection() {
           onPlay={() => setIsPlaying(true)}
           onPause={() => setIsPlaying(false)}
         >
-          <source src="/assets/hero-video.mp4" type="video/mp4" />
-          <source src="/assets/hero-video.webm" type="video/webm" />
+          <source src="/assets/video.mp4" type="video/mp4" />
           {/* Fallback image for browsers that don't support video */}
           <img
             src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg"

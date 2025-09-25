@@ -1,13 +1,19 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
-import { Analytics } from '@/components/Analytics'
+import { Analytics } from '../components/Analytics'
 
 const inter = Inter({ 
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-inter',
 })
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 5,
+}
 
 export const metadata: Metadata = {
   title: 'Second Chance at Sunset Café - Interactive Dating Adventure',
@@ -23,8 +29,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Second Chance at Sunset Café',
     description: 'An interactive dating adventure with real actors and multiple endings',
-  },
-  viewport: 'width=device-width, initial-scale=1, maximum-scale=5',
+  }
 }
 
 export default function RootLayout({

@@ -1,6 +1,7 @@
 'use client'
+
 import { useEffect } from 'react'
-import { trackEvent, initializeAnalytics } from '@/utils/analytics'
+import { trackEvent, initializeAnalytics } from '../utils/analytics'
 
 export function Analytics() {
   useEffect(() => {
