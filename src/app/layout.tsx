@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
+import { Analytics as VercelAnalytics } from '@vercel/analytics/react'
 import { Analytics } from '../components/Analytics'
 
 const inter = Inter({ 
@@ -42,6 +43,7 @@ export default function RootLayout({
       <body className={`${inter.className} antialiased bg-cream text-dark-brown overflow-x-hidden`}>
         <Analytics />
         {children}
+        <VercelAnalytics />
       </body>
     </html>
   )
